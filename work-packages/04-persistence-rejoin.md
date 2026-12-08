@@ -15,7 +15,7 @@ Status: open
 
 ## Scope
 
-- `schema.sql`: tournaments, participants, duels, flips (with call, call source, result, timestamp).
+- `backend/schema.sql`: tournaments, participants, duels, flips (with call, call source, result, timestamp).
 - `db.rs`: write after every flip, load on start.
 - Recognising participants per decision Q2.
 

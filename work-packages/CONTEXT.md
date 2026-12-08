@@ -17,7 +17,7 @@ grep -H '^Status:' work-packages/*.md
 | Reference | `_reference/architecture.md` | "Invariants", plus what the package lists | Boundaries |
 | Reference | `_reference/conventions.md` | whole file | Style, tests, Git |
 | Reference | `_reference/glossary.md` | as needed | Names in code |
-| Code | `src/`, `tests/` | only the modules the package touches | Current state |
+| Code | `backend/src/`, `backend/tests/`, `frontend/` | only the modules the package touches | Current state |
 
 Don't read other packages unless this package lists one as a prerequisite.
 
@@ -35,8 +35,8 @@ Don't read other packages unless this package lists one as a prerequisite.
 ### Stage 2: Build
 
 1. Branch `package-NN-short-name` off `main`.
-2. Tests from "Test cases" first, then the code, until `cargo test` passes.
-3. `cargo fmt` and `cargo clippy` with no warnings.
+2. Tests from "Test cases" first, then the code, until `cargo test` passes (run cargo in `backend/`).
+3. `cargo fmt` and `cargo clippy` with no warnings. If `frontend/` changed: `npm run format` and `npm run lint` there.
 4. Under "Notes", record what turned out differently from the plan and why.
 5. Set the status to `in progress` while the branch is open.
 
@@ -56,7 +56,7 @@ Don't read other packages unless this package lists one as a prerequisite.
 | Artifact | Location |
 |---|---|
 | Completed package with status | `work-packages/NN-*.md` |
-| Code and tests | `src/`, `tests/`, `templates/`, `schema.sql` |
+| Code and tests | `backend/src/`, `backend/tests/`, `backend/schema.sql`, `frontend/` |
 | New open questions | `_reference/open-questions.md` |
 
 ## New package

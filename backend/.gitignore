@@ -1,0 +1,18 @@
+# Rust build output
+/target/
+
+# rustfmt backups
+**/*.rs.bk
+
+# Local SQLite databases (the schema lives in schema.sql)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Debugger and profiler output
+*.pdb
+perf.data*
+flamegraph.svg

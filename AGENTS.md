@@ -16,7 +16,8 @@ file has one job, and you read only what the current step needs.
 | `_reference/` | Stable rules: game rules, architecture, conventions, glossary, open questions, proposal |
 | `work-packages/` | One package per file, each with a status line. This is what to do next |
 | `_templates/` | Templates. A new work package is a copy of `_templates/work-package.md` |
-| `src/`, `tests/`, `templates/`, `schema.sql` | Code, once it exists (not created yet) |
+| `backend/` | Rust crate: `src/`, `tests/`, `schema.sql`, clippy and rustfmt config |
+| `frontend/` | askama templates, CSS and JS, Prettier and ESLint config |
 
 ## Where to go for each task
 

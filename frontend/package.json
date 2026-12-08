@@ -1,0 +1,17 @@
+{
+  "name": "coinflip-frontend",
+  "private": true,
+  "description": "Templates, CSS and JS for the Coin-Flip Tournament. Node is only used for formatting and linting.",
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}

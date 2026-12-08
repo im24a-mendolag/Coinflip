@@ -1,0 +1,3 @@
+# askama looks for templates in the frontend folder
+[general]
+dirs = ["../frontend/templates"]

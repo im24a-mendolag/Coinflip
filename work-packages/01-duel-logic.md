@@ -16,7 +16,7 @@ Status: open
 
 ## Scope
 
-- Create `Cargo.toml` (package `coinflip`) and `.gitignore`.
+- Add the dependencies this package needs to `backend/Cargo.toml` (the crate and `.gitignore` exist since LU01.A02).
 - `coin.rs`: `Side`, the coin as a trait or parameter, a real coin using `rand`, a fixed sequence for tests.
 - `duel.rs`: the duel as a state machine. Make a call, deadline expired, third flip, winner.
 - Invalid transitions (wrong player calls, call after the duel ended, second call) return an error.

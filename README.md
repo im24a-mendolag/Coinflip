@@ -11,7 +11,8 @@ School project by Giovanni and Ennio. Backend in Rust with axum, askama, Server-
 
 ## Status
 
-Planning. No code yet. The next step is [work package 01: duel logic](work-packages/01-duel-logic.md).
+Project base is set up (backend and frontend folders, linters, formatters). No app code yet.
+The next step is [work package 01: duel logic](work-packages/01-duel-logic.md).
 
 ## How this repo is organised
 
@@ -25,12 +26,33 @@ the folder structure tells both people and AI agents where everything lives and 
 | [`_reference/`](_reference/CONTEXT.md) | Stable rules: game rules, architecture and invariants, conventions, glossary, open questions, the proposal |
 | [`work-packages/`](work-packages/CONTEXT.md) | One file per piece of work, each with a status line, spec, test cases and acceptance checklist |
 | [`_templates/`](_templates/work-package.md) | Template for new work packages |
+| [`backend/`](backend/) | Rust crate: server, game logic, database |
+| [`frontend/`](frontend/) | askama templates, CSS and JS |
 
 To see where the project stands:
 
 ```
 grep -H '^Status:' work-packages/*.md
 ```
+
+## Getting started
+
+You need [Rust](https://rustup.rs) (stable, with clippy and rustfmt) and, for the frontend checks only, [Node.js](https://nodejs.org).
+
+```
+cd backend
+cargo run                                   # start the server
+cargo test                                  # run the tests
+cargo fmt                                   # format
+cargo clippy --all-targets -- -D warnings   # lint
+
+cd ../frontend
+npm install                                 # Prettier and ESLint
+npm run format                              # format CSS and JS
+npm run lint                                # lint JS
+```
+
+Details on the layout and the lint rules: [`_reference/architecture.md`](_reference/architecture.md#layout).
 
 ## Decisions still needed
 

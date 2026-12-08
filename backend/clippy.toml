@@ -1,0 +1,7 @@
+# Allow unwrap()/expect() inside #[cfg(test)] and #[test] code.
+# Outside of tests the lints in Cargo.toml warn about them.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-print-in-tests = true
+allow-dbg-in-tests = true
