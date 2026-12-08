@@ -1,0 +1,32 @@
+[package]
+name = "coinflip"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Dependencies (axum, askama, rusqlite, rand, statrs, ...) are added and pinned
+# by the work packages that need them.
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
+
+[lints.clippy]
+# The default lint groups (correctness, suspicious, style, complexity, perf)
+# stay on. `pedantic` adds stricter checks, which is useful while learning Rust.
+pedantic = { level = "warn", priority = -1 }
+# Too noisy for a small school project
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+# Conventions: no unwrap() outside tests and main, an invalid transition is an
+# error and not a panic.
+unwrap_used = "warn"
+expect_used = "warn"
+panic = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "warn"
+print_stdout = "warn"
