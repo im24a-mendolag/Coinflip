@@ -15,10 +15,9 @@ in `game-rules.md` or `architecture.md` is updated.
 | Q5 | Maximum number of participants? | 16 | 02, 03 |
 | Q6 | Place byes randomly or spread them evenly across the bracket? | Spread evenly, so two bye players don't meet in round 2 when avoidable | 02 |
 | Q7 | What does the future opponent of a removed participant get? | A bye in the next round | 02 |
-| Q8 | Which language is the UI text in (English or German)? | None yet, Giovanni and Ennio decide | 03 |
 
 ## Log
 
 | Date | Decision | Who |
 |---|---|---|
-| | No entries yet | |
+| 2026-12-08 | Q8: UI text is in English | Giovanni |

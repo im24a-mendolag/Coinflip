@@ -2,8 +2,7 @@
 
 ## Language
 
-- Everything is in English: documentation, code, identifiers, comments, commit messages and log messages.
-- UI text (labels, copy, error messages shown to players) is not decided yet, see Q8 in `open-questions.md`.
+- Everything is in English: documentation, code, identifiers, comments, commit messages, log messages and UI text.
 
 ## Rust
 

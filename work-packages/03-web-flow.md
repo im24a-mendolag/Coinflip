@@ -12,7 +12,7 @@ Status: open
 |---|---|---|
 | Rules | `_reference/game-rules.md` | Tournament, Deadline |
 | Architecture | `_reference/architecture.md` | Planned layout, Runtime, Invariants 1, 2, 5, 6 |
-| Open questions | `_reference/open-questions.md` | Q1, Q3, Q4, Q5, Q8 |
+| Open questions | `_reference/open-questions.md` | Q1, Q3, Q4, Q5 |
 
 ## Scope
 
