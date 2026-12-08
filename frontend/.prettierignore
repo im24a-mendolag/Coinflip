@@ -1,0 +1,4 @@
+node_modules/
+package-lock.json
+# askama templates use {% %} tags that Prettier's HTML parser would break
+templates/

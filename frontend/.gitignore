@@ -1,0 +1,7 @@
+# Node dependencies (only needed for Prettier and ESLint)
+/node_modules/
+npm-debug.log*
+
+# Caches
+.eslintcache
+.prettiercache
