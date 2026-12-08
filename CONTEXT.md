@@ -12,7 +12,7 @@ Every package goes through the same three stages, described in `work-packages/CO
 2. **Build**: write tests and code until `cargo test` passes.
 3. **Review**: tick off the invariants and test cases, set the status to `done`.
 
-Why packages are files and not numbered stage folders: a stage's output here is code in `src/`,
+Why packages are files and not numbered stage folders: a stage's output here is code in `backend/src/`,
 not text handed to the next stage. So the stages are sections in each package file, and the
 process is written down once in `work-packages/CONTEXT.md`.
 
