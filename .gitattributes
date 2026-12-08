@@ -1,0 +1,8 @@
+# Store text files with LF in the repo, so Windows and Linux clones don't show
+# every line as changed. Matches end_of_line in .editorconfig.
+* text=auto eol=lf
+
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ico binary
