@@ -1,5 +1,7 @@
 # Coin-Flip Tournament
 
+[![Build Frontend](https://github.com/im24a-mendolag/Coinflip/actions/workflows/frontend_job.yml/badge.svg)](https://github.com/im24a-mendolag/Coinflip/actions/workflows/frontend_job.yml)
+
 A live knockout tournament for the whole class, in a discipline where there is nothing to be good at.
 
 Up to 16 people join on their phones with just a name. Each duel is best of three coin flips with
