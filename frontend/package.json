@@ -6,7 +6,9 @@
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lint": "eslint ."
+    "format-check": "prettier --check .",
+    "lint": "eslint .",
+    "lint-check": "eslint ."
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
